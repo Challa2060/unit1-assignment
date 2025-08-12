@@ -1,0 +1,4 @@
+Example document
+
+editing document using nano command
+
