@@ -1,3 +1,10 @@
 giasdads dasd 
 
  asda sjhbib aksjdn
+<<<<<<< Updated upstream
+ 
+another line
+=======
+
+aagain
+>>>>>>> Stashed changes
